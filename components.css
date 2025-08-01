@@ -1,0 +1,343 @@
+li::marker {
+    content: "";
+}
+
+body {
+    width: 100vw;
+    margin: 0;
+    background-color: var(--color-bg);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+}
+
+.container {
+    margin: 0;
+    container-type: inline-size;
+    container-name: Layout;
+    width: 100%;
+    height: 100%;
+}
+
+/* Container Queries*/
+@container Layout (max-width:768px) {
+    .flex-wrapper {
+        flex-direction: column !important;
+        gap: var(--space-md);
+    }
+
+    .card {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    .card button {
+        min-width: 100px;
+    }
+    .form-compo .card{
+        grid-template-columns: auto !important;
+        min-width: 200px;
+    }
+}
+
+/* Navigation Bar and Toogle Theme Toogle. */
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-sm);
+    border-bottom: 2px solid var(--color-border);
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: var(--space-md);
+    font-size: var(--font-size-base);
+    user-select: none;
+}
+
+.logo {
+    color: var(--color-text);
+    font-size: var(--font-size-2xl);
+    font-weight: 800;
+    text-shadow: var(--shadow-md);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-text-secondary);
+    font-weight: 600;
+}
+
+/* Content */
+.content {
+    padding: var(--space-lg) 0 var(--space-lg) 0;
+}
+
+.heading {
+    font-size: var(--font-size-2xl);
+    text-align: center;
+    color: #6995e6;
+    font-weight: 800;
+    text-shadow: var(--shadow-md);
+}
+
+.text {
+    text-align: center;
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    font-weight: 500;
+}
+
+/* Buttons */
+
+.buttons p {
+    font-size: var(--font-size-xl);
+    color: var(--color-text);
+    width: 100%;
+    border-bottom: 2px solid var(--color-border);
+    padding-left: 1%;
+    padding-bottom: var(--space-md);
+    font-weight: 800;
+    text-shadow: var(--shadow-md);
+}
+
+.flex-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.card {
+    width: max-content;
+    height: 200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: var(--space-lg);
+    gap: var(--space-sm);
+    background-color: var(--color-card);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+}
+
+.card button {
+    width: 10cqw;
+    height: 5cqh;
+    font-family: var(--font-sans);
+    border: none;
+    border-radius: var(--radius-sm);
+    color: #ffffff;
+}
+
+#Primary {
+    background-color: #696be6;
+    cursor: pointer;
+}
+
+#Secondary {
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    outline: 0.5px solid var(--color-text);
+    cursor: pointer;
+}
+
+#Ghost {
+    color: var(--color-text-secondary);
+    background-color: var(--color-bg-secondary);
+    cursor: pointer;
+}
+
+#disabled {
+    background-color: #999aeb;
+    cursor: not-allowed;
+}
+
+#Normal {
+    background-color: #696be6;
+}
+
+#Hover {
+    background-color: #7678fb;
+    transform: scale(1.08);
+    box-shadow: var(--shadow-md);
+    will-change: scale;
+}
+
+#Active {
+    background-color: #5557bd;
+    outline: 1px solid #7678fb;
+}
+
+/* Form */
+.form-compo p {
+    font-size: var(--font-size-xl);
+    color: var(--color-text);
+    width: 100%;
+    border-bottom: 2px solid var(--color-border);
+    padding-left: 1%;
+    padding: var(--space-md);
+    font-weight: 800;
+    text-shadow: var(--shadow-md);
+}
+
+.form-compo span {
+    font-size: var(--font-size-lg);
+    color: var(--color-text);
+    font-weight: 500;
+}
+
+.form-compo .card {
+    grid-template-columns: auto;
+}
+
+.form-compo label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text);
+    font-weight: 500;
+}
+
+.f-text {
+    border: var(--color-bg);
+    font-size: var(--font-size-sm);
+    width: 25cqw;
+    min-width: 150px;
+    border-radius: 5px;
+    background-color: var(--color-bg);
+    padding: 0.4rem;
+    color: var(--color-text-secondary);
+}
+/* Custom Checkbox - using your .checkbox class */
+.checkbox {
+    width: 18px;
+    height: 18px;
+    appearance: none;
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-bg);
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.checkbox:checked {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.checkbox:checked::after {
+    content: '✓';
+    position: absolute;
+    top: -1px;
+    left: 2px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Toggle Switch - using your .toggle-check class */
+.toggle-check {
+    width: 44px;
+    height: 24px;
+    appearance: none;
+    background-color: var(--color-bg);
+    border-radius: 12px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border: none;
+}
+
+.toggle-check:checked {
+    background-color: var(--color-primary);
+}
+
+.toggle-check::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.toggle-check:checked::after {
+    transform: translateX(20px);
+}
+
+/* Your existing wrapper spans */
+.checkbox-wrapper span, .toggle-wrapper span {
+    font-size: var(--font-size-sm);
+    color: var(--color-text);
+    font-weight: 500;
+}
+.checkbox-wrapper, .toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    cursor: pointer;
+    margin-bottom: var(--space-sm);
+}
+/* ========================================
+   HOVER EFFECTS - ADD AT BOTTOM
+======================================== */
+
+/* Navigation hover effects */
+.nav-links a:hover {
+    color: var(--color-text);
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+}
+
+.logo:hover {
+    color: var(--color-primary);
+    transform: scale(1.02);
+    transition: all 0.2s ease;
+}
+
+/* Theme toggle hover */
+label[for="theme-toggle"]:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+/* Button hover effects  */
+#Primary:hover, #Normal:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+#Secondary:hover {
+    background-color: var(--color-card);
+    transform: translateY(-1px);
+}
+
+#Ghost:hover {
+    background-color: var(--color-border);
+}
+
+/* Input hover effects */
+.f-text:hover {
+    border-color: var(--color-primary);
+    transition: border-color 0.2s ease;
+}
+
+/* Checkbox hover effects */
+.checkbox:hover {
+    border-color: var(--color-primary);
+    transform: scale(1.05);
+}
+
+.toggle-check:hover {
+    transform: scale(1.02);
+}
+
+/* Card hover enhancement */
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse UI kit</title>
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="tokens.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a class="logo" href="#">Pulse UI</a>
+            <ul class="nav-links">
+                <li><a href="#">Components</a></li>
+                <li><a href="#">Docs</a></li>
+                <li><a href="#">GitHub</a></li>
+                <li>
+                    <label for="theme-toggle">
+                        <input type="checkbox" id="theme-toggle" style="display: none;">
+                        <span id="moon">🌙</span><span id="sun">☀️</span>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+        <div class="content">
+            <p class="heading">Pulse UI Kit</p>
+            <p class="text">A modern, theme-ready component library built with pure CSS and <br>
+                design tokens. Perfect for SaaS dashboards, landing pages, and <br>
+                product interfaces.</p>
+        </div>
+        <div class="buttons">
+            <p>Buttons</p>
+            <div class="flex-wrapper">
+                <div class="card">
+                    <button id="Primary">Primary</button>
+                    <button id="Secondary">Secondary</button>
+                    <button id="Ghost">Ghost</button>
+                    <button disabled id="disabled">Disabled</button>
+                </div>
+                <div class="card">
+                    <button id="Normal">Normal</button>
+                    <button id="Hover">Hover</button>
+                    <button id="Active">Active</button>
+                </div>
+            </div>
+        </div>
+        <div class="form-compo">
+            <p>Form</p>
+            <div class="flex-wrapper">
+                <div class="card">
+                    <span>Text Inputs</span><br>
+                    <label for="email">Email Adress</label>
+                    <input type="email" placeholder="Enter your email" class="f-text" id="email"><br>
+                    <label for="pass">Password</label>
+                    <input type="password" placeholder="Enter your password" class="f-text" id="pass">
+                </div>
+                <div class="card">
+                    <span>Checkboxes & Toggles</span><br>
+                    <label class="checkbox-wrapper">
+                        <input type="checkbox" class="checkbox"  checked>
+                        <span >Remember me</span>
+                    </label>
+                    <label class="checkbox-wrapper">
+                        <input type="checkbox" class="checkbox"  >
+                        <span>Subscribe to newsletter</span>
+                    </label>
+                    <label class="toggle-wrapper">
+                        <input type="checkbox" class="toggle-check" checked >
+                        <span>Enable notifications</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+</body>
+
+</html>
